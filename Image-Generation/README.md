@@ -41,11 +41,11 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Image-Generation` (m
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **64** of 6,114 total.
+- Owned in this category: **64** of 6,121 total.
 - New Batch-2 installs here: none.
 - Discovery candidates (discipline F, first-seen search group): 386 deduped, 355 not owned, 6 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **64** of 6,114 total.
+- Owned in this category: **64** of 6,121 total.
 - New Batch-3 Grade-A installs here: none.

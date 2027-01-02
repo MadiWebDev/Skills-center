@@ -39,12 +39,12 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Documentation` (meth
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **124** of 6,114 total.
+- Owned in this category: **124** of 6,121 total.
 - New Batch-2 Grade-A installs here: `deck-guizang-editorial` (OWN-05883), `html-ppt-obsidian-claude-gradient` (OWN-05887), `html-ppt-testing-safety-alert` (OWN-05888), `html-ppt-weekly-report` (OWN-05889), `html-ppt-zhangzara-broadside` (OWN-05890), `html-ppt-zhangzara-cobalt-grid` (OWN-05891), `html-ppt-zhangzara-coral` (OWN-05892).
 - Discovery candidates (discipline N, first-seen search group): 181 deduped, 133 not owned, 4 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **124** of 6,114 total.
+- Owned in this category: **124** of 6,121 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `api-docs` (OWN-05904), `doc-gen` (OWN-05905).

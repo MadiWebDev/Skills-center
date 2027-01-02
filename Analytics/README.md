@@ -38,12 +38,12 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Analytics` (method: 
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **168** of 6,114 total.
+- Owned in this category: **169** of 6,121 total.
 - New Batch-2 Grade-A installs here: `data-report` (OWN-05882), `hps-y2k-chrome` (OWN-05886), `huashu-sparkline-arc` (OWN-05893).
 - Discovery candidates (discipline K, first-seen search group): 260 deduped, 200 not owned, 2 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **168** of 6,114 total.
+- Owned in this category: **169** of 6,121 total.
 - New Batch-3 Grade-A installs here: `trading-analysis-dashboard-template` (OWN-05902).
 - New Batch-4 Grade-A installs here: `sublinear-solver` (OWN-05907).
