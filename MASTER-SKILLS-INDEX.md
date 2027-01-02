@@ -2,7 +2,7 @@
 
 Generated 2026-12-30 (Phase 1); refreshed 2026-12-30 after Batch 3 install. Full searchable data: `SKILLS-CATALOG.csv` / `SKILLS-CATALOG.xlsx` (owned) and `DISCOVERY-BATCH-1.csv` (candidates).
 
-## Owned skills by category — 6,104 total
+## Owned skills by category — 6,114 total
 
 Classifier: transparent keyword scoring, documented in `CLASSIFIER.md`. Single-category assignment; 495 (8.4%) landed in Other/Unclassified.
 
@@ -10,23 +10,23 @@ Classifier: transparent keyword scoring, documented in `CLASSIFIER.md`. Single-c
 |---|---|---|
 | AI-Agents | 1,624 | [AI-Agents/README.md](AI-Agents/README.md) |
 | Development | 952 | [Development/README.md](Development/README.md) |
-| Other (incl. 495 Unclassified, 3D-Design 85, Finance 43, Productivity 39, Healthcare 32) | 721 | [Other/README.md](Other/README.md) |
+| Other (incl. 495 Unclassified, 3D-Design 85, Finance 43, Productivity 39, Healthcare 32) | 722 | [Other/README.md](Other/README.md) |
 | Testing-QA | 652 | [Testing-QA/README.md](Testing-QA/README.md) |
-| Business | 309 | [Business/README.md](Business/README.md) |
+| Business | 310 | [Business/README.md](Business/README.md) |
 | DevOps | 287 | [DevOps/README.md](DevOps/README.md) |
-| Marketing | 224 | [Marketing/README.md](Marketing/README.md) |
+| Marketing | 226 | [Marketing/README.md](Marketing/README.md) |
 | UI-UX | 211 | [UI-UX/README.md](UI-UX/README.md) |
-| Security | 227 | [Security/README.md](Security/README.md) |
-| SEO | 176 | [SEO/README.md](SEO/README.md) |
+| Security | 229 | [Security/README.md](Security/README.md) |
+| SEO | 178 | [SEO/README.md](SEO/README.md) |
 | Video-Generation | 167 | [Video-Generation/README.md](Video-Generation/README.md) |
 | Analytics | 168 | [Analytics/README.md](Analytics/README.md) |
 | Documentation | 124 | [Documentation/README.md](Documentation/README.md) |
 | Databases | 84 | [Databases/README.md](Databases/README.md) |
 | Research | 66 | [Research/README.md](Research/README.md) |
-| Image-Generation | 63 | [Image-Generation/README.md](Image-Generation/README.md) |
-| Blockchain-Web3 | 27 | [Blockchain-Web3/README.md](Blockchain-Web3/README.md) |
+| Image-Generation | 64 | [Image-Generation/README.md](Image-Generation/README.md) |
+| Blockchain-Web3 | 28 | [Blockchain-Web3/README.md](Blockchain-Web3/README.md) |
 | Education | 22 | [Education/README.md](Education/README.md) |
-| **Total** | **6,104** | |
+| **Total** | **6,114** | |
 
 All owned rows: Installation Status = Installed (Muse), Local Folder = `custom-skills/<folder>`. Security Grade = NOT RATED except the 15 Batch-2 + 9 Batch-3 installs (Grade A 100/100, grade-checked 2026-12-30). 2,069 rows carry a frontmatter source repo (labelled unverified live); license UNVERIFIED on 1,841 rows. Nothing was invented to fill gaps.
 
@@ -52,8 +52,8 @@ Warnings that matter: registry "stars" are repository-level and sometimes implau
 
 - Duplicate-flagged owned rows: 612 (name 70 rows/35 groups · description 8/4 · templated-content 563/55); Unique: 5,267. Nothing deleted. See `Duplicate-Reports/DUPLICATE-REPORT.md`.
 - Review-High (heuristic): 319 owned → `MANUAL-REVIEW.md`, `Quarantined/README.md`.
-- Ready: 6,104 installed (15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 + 10 Batch-15 + 10 Batch-16 + 10 Batch-17 + 10 Batch-18 + 10 Batch-19 + 10 Batch-20 + 10 Batch-21 + 10 Batch-22 + 10 Batch-23 Grade-A + 2 reconciled local) → `READY-TO-INSTALL.md`.
+- Ready: 6,114 installed (15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 + 10 Batch-15 + 10 Batch-16 + 10 Batch-17 + 10 Batch-18 + 10 Batch-19 + 10 Batch-20 + 10 Batch-21 + 10 Batch-22 + 10 Batch-23 + 10 Batch-24 Grade-A + 2 reconciled local) → `READY-TO-INSTALL.md`.
 
 ## Separate counts (never merged)
 
-Discovered 4,065 deduped · Verified 2,003 grade-checked (Batches 2-23) · Downloaded 223 text-only (Batches 2-23) · Security-approved 223 Grade-A · Installed 6,104 (5,879 pre-existing + 2 reconciled local + 15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 + 10 Batch-15 + 10 Batch-16 + 10 Batch-17 + 10 Batch-18 + 10 Batch-19 + 10 Batch-20 + 10 Batch-21 + 10 Batch-22 + 10 Batch-23; culture-index removed upstream, not installed) · Unverified 4,065 candidates + all owned grades · Rejected 0 · Duplicate entries 435 (discovery) + 612 flagged rows (owned).
+Discovered 4,065 deduped · Verified 2,103 grade-checked (Batches 2-24) · Downloaded 233 text-only (Batches 2-24) · Security-approved 233 Grade-A · Installed 6,114 (5,879 pre-existing + 2 reconciled local + 15 Batch-2 + 9 Batch-3 + 10 Batch-4 + 10 Batch-5 + 10 Batch-6 + 9 Batch-7 + 10 Batch-8 + 10 Batch-9 + 10 Batch-10 + 10 Batch-11 + 10 Batch-12 + 10 Batch-13 + 10 Batch-14 + 10 Batch-15 + 10 Batch-16 + 10 Batch-17 + 10 Batch-18 + 10 Batch-19 + 10 Batch-20 + 10 Batch-21 + 10 Batch-22 + 10 Batch-23 + 10 Batch-24; culture-index removed upstream, not installed) · Unverified 4,065 candidates + all owned grades · Rejected 0 · Duplicate entries 435 (discovery) + 612 flagged rows (owned).

@@ -43,11 +43,11 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Marketing` (method: 
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **224** of 6,104 total.
+- Owned in this category: **226** of 6,114 total.
 - New Batch-2 Grade-A installs here: `guizang-ppt` (OWN-05884), `kami-landing` (OWN-05894).
 - Discovery candidates (discipline H, first-seen search group): 260 deduped, 164 not owned, 9 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **224** of 6,104 total.
+- Owned in this category: **226** of 6,114 total.
 - New Batch-3 Grade-A installs here: `social-media-dashboard` (OWN-05900).

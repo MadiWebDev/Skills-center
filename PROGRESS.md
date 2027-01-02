@@ -166,3 +166,9 @@ Mode: Local build only. No GitHub push, no new skill installs, no sign-ups/keys/
 
 ## Batch 23 install complete (2027-01-02)
 - 10 of 10 installed text-only after user approval; disk/catalog 6,094 -> 6,104, zero overwrites, skill-search verified, MIT/Apache-2.0 repo licenses verified. Candidates grade-checked 2,200/2,971.
+
+## Batch 24 grade-check (2027-01-02)
+- Candidates 2201-2300 (ranks 3232-3345) grade-checked sequentially, zero 429/500s: A 96 / B 3 / D 1 (all 100 grade+score+date shown; 85x 100/100). Proposed install batch = 10 (6 core + 4 optional, all Grade A 100/100, MIT/Apache-2.0 text-only), awaiting user approval. Critical-finding/link-scheme skills do-not-install (4); AGPL/LGPL/CC-NC/CC-SA/no-license and paid/account/repo-internal sets held (28); templated variants manual-inspection (58). Installed/catalog 6,104 = disk 6,104. Candidates grade-checked 2,300/2,971.
+
+## Batch 24 install complete (2027-01-02)
+- 10 of 10 installed text-only after user approval; disk/catalog 6,104 -> 6,114, zero overwrites, skill-search verified, MIT/Apache-2.0 repo licenses verified. Candidates grade-checked 2,300/2,971.

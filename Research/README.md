@@ -39,12 +39,12 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Research` (method: `
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **66** of 6,104 total.
+- Owned in this category: **66** of 6,114 total.
 - New Batch-2 Grade-A installs here: `hps-academic-paper` (OWN-05885).
 - Discovery candidates (discipline K, first-seen search group): 260 deduped, 200 not owned, 2 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **66** of 6,104 total.
+- Owned in this category: **66** of 6,114 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `research-synthesize` (OWN-05906).

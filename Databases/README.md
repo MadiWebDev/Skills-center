@@ -41,11 +41,11 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Databases` (method: 
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **84** of 6,104 total.
+- Owned in this category: **84** of 6,114 total.
 - New Batch-2 installs here: none.
 - Discovery candidates (discipline E, first-seen search group): 265 deduped, 216 not owned, 0 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **84** of 6,104 total.
+- Owned in this category: **84** of 6,114 total.
 - New Batch-3 Grade-A installs here: none.

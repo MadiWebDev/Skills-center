@@ -4,7 +4,7 @@ Quarantine **candidates** from heuristic flags only. No skill body has
 been moved, disabled, or deleted by the catalog build.
 
 - Review-High priority rows (candidates): **319**
-  of 6,104 owned skills (heuristic scan covered Phase-1 5,879).
+  of 6,114 owned skills (heuristic scan covered Phase-1 5,879).
 - Rule: obfuscation markers in SKILL.md, or credential keywords +
   network patterns + at least one script file together
   (see `../CLASSIFIER.md`).
