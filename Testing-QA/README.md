@@ -41,12 +41,12 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Testing-QA` (method:
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **651** of 6,094 total.
+- Owned in this category: **652** of 6,104 total.
 - New Batch-2 Grade-A installs here: `caveman-review` (OWN-05881).
 - Discovery candidates (discipline C, first-seen search group): 333 deduped, 191 not owned, 14 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **651** of 6,094 total.
+- Owned in this category: **652** of 6,104 total.
 - New Batch-3 Grade-A installs here: `pptx-html-fidelity-audit` (OWN-05898).
 - New Batch-4 Grade-A installs here: `validate-plugin` (OWN-05908), `ship-it` (OWN-05913).

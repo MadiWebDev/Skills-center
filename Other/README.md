@@ -46,11 +46,11 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Other` (method: `../
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **721** of 6,094 total.
+- Owned in this category: **721** of 6,104 total.
 - New Batch-2 installs here: none.
 - Discovery candidates (discipline O, first-seen search group): 377 deduped, 346 not owned, 5 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **721** of 6,094 total.
+- Owned in this category: **721** of 6,104 total.
 - New Batch-3 Grade-A installs here: none.

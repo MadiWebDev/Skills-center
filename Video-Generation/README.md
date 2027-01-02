@@ -45,11 +45,11 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Video-Generation` (m
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **166** of 6,094 total.
+- Owned in this category: **167** of 6,104 total.
 - New Batch-2 installs here: none.
 - Discovery candidates (discipline G, first-seen search group): 161 deduped, 115 not owned, 1 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **166** of 6,094 total.
+- Owned in this category: **167** of 6,104 total.
 - New Batch-3 Grade-A installs here: `swiss-user-research-video-template` (OWN-05901).

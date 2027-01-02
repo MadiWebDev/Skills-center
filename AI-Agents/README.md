@@ -45,12 +45,12 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `AI-Agents` (method: 
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **1,624** of 6,094 total.
+- Owned in this category: **1,624** of 6,104 total.
 - New Batch-2 Grade-A installs here: `touchdesigner-mcp` (OWN-05880).
 - Discovery candidates (discipline A, first-seen search group): 389 deduped, 242 not owned, 11 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **1,624** of 6,094 total.
+- Owned in this category: **1,624** of 6,104 total.
 - New Batch-3 Grade-A installs here: none.
 - New Batch-4 Grade-A installs here: `learn-mcp` (OWN-05912).

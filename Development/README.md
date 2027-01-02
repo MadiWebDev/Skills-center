@@ -47,12 +47,12 @@ Full data: filter `../SKILLS-CATALOG.csv` where Category = `Development` (method
 
 ## Refresh 2026-12-30 (Batch 2)
 
-- Owned in this category: **951** of 6,094 total.
+- Owned in this category: **952** of 6,104 total.
 - New Batch-2 installs here: none.
 - Discovery candidates (discipline B, first-seen search group): 351 deduped, 201 not owned, 11 grade-checked so far. See `../Discovery/By-Category/` splits and `../DISCOVERY-BATCH-1.csv`.
 
 ## Refresh 2026-12-30 (Batch 3)
 
-- Owned in this category: **951** of 6,094 total.
+- Owned in this category: **952** of 6,104 total.
 - New Batch-3 Grade-A installs here: `od-code-migration` (OWN-05895), `od-nextjs-export` (OWN-05896), `od-react-export` (OWN-05897).
 - New Batch-4 Grade-A installs here: `adr-review` (OWN-05909).

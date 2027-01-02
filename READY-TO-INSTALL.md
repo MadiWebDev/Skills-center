@@ -2,7 +2,7 @@
 
 Generated 2026-12-30.
 
-## Already installed and ready to use: 6,094 owned skills (5,879 Phase 1 + 2 reconciled local + 15 Batch 2 + 9 Batch 3 + 10 Batch 4 + 10 Batch 5 + 10 Batch 6 + 9 Batch 7 + 10 Batch 8 + 10 Batch 9 + 10 Batch 10 + 10 Batch 11 + 10 Batch 12 + 10 Batch 13 + 10 Batch 14 + 10 Batch 15 + 10 Batch 16 + 10 Batch 17 + 10 Batch 18 + 10 Batch 19 + 10 Batch 20 + 10 Batch 21 + 10 Batch 22 Grade-A installs; culture-index removed upstream, not installed)
+## Already installed and ready to use: 6,104 owned skills (5,879 Phase 1 + 2 reconciled local + 15 Batch 2 + 9 Batch 3 + 10 Batch 4 + 10 Batch 5 + 10 Batch 6 + 9 Batch 7 + 10 Batch 8 + 10 Batch 9 + 10 Batch 10 + 10 Batch 11 + 10 Batch 12 + 10 Batch 13 + 10 Batch 14 + 10 Batch 15 + 10 Batch 16 + 10 Batch 17 + 10 Batch 18 + 10 Batch 19 + 10 Batch 20 + 10 Batch 21 + 10 Batch 22 + 10 Batch 23 Grade-A installs; culture-index removed upstream, not installed)
 
 These live in `~/workspace/custom-skills/<folder>` (Muse) and are catalogued in SKILLS-CATALOG.csv / .xlsx with Local Folder paths. No reinstall needed. Category counts are in MASTER-SKILLS-INDEX.md; search the catalog by name/category.
 
